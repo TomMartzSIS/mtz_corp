@@ -7,8 +7,8 @@
 * **Curso:** Introducción a Git y GitHub para la Gestión de Proyectos Digitales
 * **Fecha de entrega:** 03/12/2026
 
-## Enlace
-* **Repositorio de GitHub:** 
+## Enlace:
+* ** https://github.com/TomMartzSIS/mtz_corp.git
 
 ## Comandos principales utilizados
 Durante el desarrollo y versionado de la landing page de **MTZ CORP** se ejecutaron los siguientes comandos:
